@@ -18,6 +18,7 @@ POST /api/users/login
   "data": {
     "id": "id",
     "username": "username",
+    "nickname"?: "nickname",
     "role": 0,
     "token": "token"
   }
