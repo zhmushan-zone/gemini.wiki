@@ -18,6 +18,7 @@ header
   "data":{
     "id": "id",
     "username": "username",
+    "nickname"?: "nickname",
     "role": 0,
     "token": "token"
   }
