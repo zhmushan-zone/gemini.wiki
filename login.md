@@ -19,6 +19,7 @@ POST /api/users/login
     "id": "id",
     "username": "username",
     "nickname"?: "nickname",
+    "job"?: "job",
     "role": 0,
     "token": "token"
   }
