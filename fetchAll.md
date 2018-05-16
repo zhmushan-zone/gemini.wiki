@@ -19,11 +19,13 @@ header
     {
       "id": "id",
       "username": "username",
+      "nickname"?: "nickname",
       "role": 0
     },
     {
       "id": "id",
       "username": "username",
+      "nickname"?: "nickname",
       "role": 1
     }
   ]
