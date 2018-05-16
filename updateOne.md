@@ -13,7 +13,8 @@ header
 参数
 ```
 {
-  "nickname": "nickname"
+  "nickname"?: "nickname",
+  "job"?: "job",
 }
 ```
 
