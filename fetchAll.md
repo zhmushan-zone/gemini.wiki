@@ -20,12 +20,14 @@ header
       "id": "id",
       "username": "username",
       "nickname"?: "nickname",
+      "job"?: "job",
       "role": 0
     },
     {
       "id": "id",
       "username": "username",
       "nickname"?: "nickname",
+      "job"?: "job",
       "role": 1
     }
   ]
