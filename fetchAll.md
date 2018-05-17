@@ -15,21 +15,6 @@ header
 {
   "code": 1,
   "msg": "成功",
-  "data":[
-    {
-      "id": "id",
-      "username": "username",
-      "nickname"?: "nickname",
-      "job"?: "job",
-      "role": 0
-    },
-    {
-      "id": "id",
-      "username": "username",
-      "nickname"?: "nickname",
-      "job"?: "job",
-      "role": 1
-    }
-  ]
+  "data": [ user ]
 }
 ```
