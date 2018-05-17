@@ -15,6 +15,9 @@ header
 {
   "nickname"?: "nickname",
   "job"?: "job",
+  "city"?: "city",
+  "sex"?: "sex",
+  "signature"?: "signature"
 }
 ```
 
