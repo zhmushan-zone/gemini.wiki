@@ -15,6 +15,6 @@ header
 {
   "code": 1,
   "msg": "成功",
-  "data": user
+  "data": { ...user, token: "token" }
 }
 ```
