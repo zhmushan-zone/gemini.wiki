@@ -15,6 +15,6 @@ POST /api/users/register
 {
   "code": "1",
   "msg": "成功",
-  "data": { ...user, token: "token" }
+  "data": { ...user, "token": "token" }
 }
 ```
