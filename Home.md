@@ -14,7 +14,6 @@ user = {
   "city"?: "city",
   "sex"?: "sex",
   "signature"?: "signature",
-  "role": 0,
-  "token": "token"
+  "role": 0
 }
 ```
