@@ -9,4 +9,10 @@ user = {
   "signature"?: "signature",
   "role": 0
 }
+
+video = {
+  "id": "id",
+  "userId": "userId",
+  "name": "name"
+}
 ```
