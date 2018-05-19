@@ -1,5 +1,5 @@
 ```
-GET /api/video
+GET /api/videos
 ```
 
 返回
