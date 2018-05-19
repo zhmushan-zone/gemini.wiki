@@ -10,3 +10,4 @@
 
 ## videos
 * [createOne](https://github.com/zhmushan/gemini/wiki/vedio-createOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/video-fetchAll)
