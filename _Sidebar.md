@@ -1,3 +1,6 @@
+## home
+* [home](https://github.com/zhmushan/gemini/wiki)
+
 ## users
 * [login](https://github.com/zhmushan/gemini/wiki/user-login)
 * [register](https://github.com/zhmushan/gemini/wiki/user-register)
