@@ -12,7 +12,7 @@ header
 
 参数
 ```
-formData
+FormData
 ```
 
 返回
