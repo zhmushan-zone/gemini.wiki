@@ -1,9 +1,9 @@
 ## users
-* [login](https://github.com/zhmushan/gemini/wiki/login)
-* [register](https://github.com/zhmushan/gemini/wiki/register)
-* [auth](https://github.com/zhmushan/gemini/wiki/auth)
-* [fetchAll](https://github.com/zhmushan/gemini/wiki/fetchAll)
-* [updateOne](https://github.com/zhmushan/gemini/wiki/updateOne)
+* [login](https://github.com/zhmushan/gemini/wiki/user-login)
+* [register](https://github.com/zhmushan/gemini/wiki/user-register)
+* [auth](https://github.com/zhmushan/gemini/wiki/user-auth)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
+* [updateOne](https://github.com/zhmushan/gemini/wiki/user-updateOne)
 
 ## videos
-* [createOne](https://github.com/zhmushan/gemini/wiki)
+* [createOne](https://github.com/zhmushan/gemini/wiki/vedio-createOne)
