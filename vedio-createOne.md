@@ -1,5 +1,5 @@
 ```
-POST /api/video
+POST /api/videos
 ```
 
 header
