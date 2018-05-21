@@ -2,6 +2,14 @@
 POST /api/users/avatar
 ```
 
+header
+```
+{
+  "id": "id",
+  "token": "token"
+}
+```
+
 参数
 ```
 FormData {
