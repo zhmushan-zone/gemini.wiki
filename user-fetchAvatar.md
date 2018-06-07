@@ -1,3 +1,3 @@
 ```
-GET /api/users/avatar/:name
+GET /avatar/:name
 ```
