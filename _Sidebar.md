@@ -7,7 +7,7 @@
 * [auth](https://github.com/zhmushan/gemini/wiki/user-auth)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
 * [updateOne](https://github.com/zhmushan/gemini/wiki/user-updateOne)
-* [createAvatar](https://github.com/zhmushan/gemini/wiki/user-createAvatar)
+* [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
 
 ## videos
