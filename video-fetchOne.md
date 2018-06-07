@@ -1,3 +1,3 @@
 ```
-GET /api/videos/:id
+GET /video/:name
 ```
