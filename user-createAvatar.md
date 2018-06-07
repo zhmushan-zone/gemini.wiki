@@ -1,5 +1,5 @@
 ```
-POST /api/users/avatar
+PUT /api/users/avatar
 ```
 
 header
