@@ -2,10 +2,18 @@
 POST /api/users/register
 ```
 
+headers
+```
+{
+  "captcha": "captcha"
+}
+```
+
 参数
 ```
 {
   "username": "username",
+  "email": "email",
   "password": "password"
 }
 ```
@@ -14,7 +22,12 @@ POST /api/users/register
 ```
 {
   "code": "1",
-  "msg": "成功",
-  "data": { ...user, "token": "token" }
+  "msg": "SUCCESS",
+  "data": {
+    "id": "id",
+    "username": "username",
+    "email": "email",
+    "token": "token"
+  }
 }
 ```
