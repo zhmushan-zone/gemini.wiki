@@ -17,4 +17,4 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/video-fetchOne)
 
 ## course
-* [createOne](https://github.com/zhmushan/gemini/wiki/course-createOne)
+* [create](https://github.com/zhmushan/gemini/wiki/course-create)
