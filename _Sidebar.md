@@ -12,7 +12,7 @@
 * [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
 
 ## videos
-* [createOne](https://github.com/zhmushan/gemini/wiki/vedio-createOne)
+* [createOne](https://github.com/zhmushan/gemini/wiki/video-createOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/video-fetchAll)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/video-fetchOne)
 
