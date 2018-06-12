@@ -5,7 +5,6 @@ GET /api/users/auth
 header
 ```
 {
-  "id": "id",
   "token": "token"
 }
 ```
