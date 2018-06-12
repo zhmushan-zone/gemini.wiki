@@ -2,7 +2,7 @@
 GET /api/users/auth
 ```
 
-header
+headers
 ```
 {
   "token": "token"
@@ -12,8 +12,13 @@ header
 返回
 ```
 {
-  "code": 1,
+  "code": "1",
   "msg": "成功",
-  "data": { ...user, "token": "token" }
+  "data": {
+    "id": "id",
+    "username": "username",
+    "email": "email",
+    "token": "token"
+  }
 }
 ```
