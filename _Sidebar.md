@@ -9,6 +9,7 @@
 * [updateOne](https://github.com/zhmushan/gemini/wiki/user-updateOne)
 * [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
+* [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
 
 ## videos
 * [createOne](https://github.com/zhmushan/gemini/wiki/vedio-createOne)
