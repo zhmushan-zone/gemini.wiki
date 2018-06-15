@@ -16,5 +16,5 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/video-fetchAll)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/video-fetchOne)
 
-## course
-* [create](https://github.com/zhmushan/gemini/wiki/course-create)
+## courses
+* [create](https://github.com/zhmushan/gemini/wiki/courses-create)
