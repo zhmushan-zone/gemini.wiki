@@ -18,7 +18,7 @@ header
   "type": [0, 1, 2],
   "difficulty": 0,
   "price": 10,
-  "section": [{text: "text"}]
+  "section": [{"title": "title"}]
 }
 ```
 
@@ -27,6 +27,18 @@ header
 {
   "code": 1,
   "msg": "成功",
-  "data": {}
+  "data": {
+    "title": "title",
+    "coverImg": "coverImg",
+    "direction": "direction",
+    "type": [0, 1, 2],
+    "difficulty": 0,
+    "price": 10,
+    "section": [{"title": "title"}],
+    "author": {
+      "id": "id",
+      ...
+    }
+  }
 }
 ```
