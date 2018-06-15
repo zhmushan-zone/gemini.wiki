@@ -1,5 +1,5 @@
 ```
-POST /api/course
+POST /api/courses
 ```
 
 header
