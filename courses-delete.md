@@ -1,5 +1,5 @@
 ```
-DELETE /api/courses
+DELETE /api/courses/:id
 ```
 
 header
