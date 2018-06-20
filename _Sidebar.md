@@ -18,3 +18,7 @@
 
 ## courses
 * [create](https://github.com/zhmushan/gemini/wiki/courses-create)
+* [update](https://github.com/zhmushan/gemini/wiki/courses-update)
+* [fetchOne](https://github.com/zhmushan/gemini/wiki/courses-fetchOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/courses-fetchAll)
+* [delete](https://github.com/zhmushan/gemini/wiki/courses-delete)
