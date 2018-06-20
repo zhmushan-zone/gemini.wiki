@@ -14,11 +14,11 @@ header
 {
   "title": "title",
   "coverImg": "coverImg",
-  "direction": "direction",
+  "direction": 1,
   "type": [0, 1, 2],
   "difficulty": 0,
   "price": 10,
-  "section": [{"title": "title"}]
+  "sections": [{"title": "title"}]
 }
 ```
 
@@ -26,19 +26,20 @@ header
 ```
 {
   "code": 1,
-  "msg": "成功",
+  "msg": "SUCCESS",
   "data": {
+    "id": "5b29e61cca51891746b20206",
     "title": "title",
-    "coverImg": "coverImg",
-    "direction": "direction",
+    "coverImg": "asdasdsad",
+    "direction": 1,
     "type": [0, 1, 2],
     "difficulty": 0,
     "price": 10,
-    "section": [{"title": "title"}],
-    "author": {
-      "id": "id",
-      ...
-    }
+    "sections": [
+      {
+        "title": "title"
+      }
+    ]
   }
 }
 ```
