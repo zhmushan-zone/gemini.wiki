@@ -6,7 +6,7 @@
 * [register](https://github.com/zhmushan/gemini/wiki/user-register)
 * [auth](https://github.com/zhmushan/gemini/wiki/user-auth)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
-* [updateOne](https://github.com/zhmushan/gemini/wiki/user-update)
+* [update](https://github.com/zhmushan/gemini/wiki/user-update)
 * [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
 * [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
