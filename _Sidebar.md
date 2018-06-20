@@ -6,15 +6,17 @@
 * [register](https://github.com/zhmushan/gemini/wiki/user-register)
 * [auth](https://github.com/zhmushan/gemini/wiki/user-auth)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
-* [updateOne](https://github.com/zhmushan/gemini/wiki/user-updateOne)
+* [updateOne](https://github.com/zhmushan/gemini/wiki/user-update)
 * [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
 * [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
 
+<!--
 ## videos
 * [createOne](https://github.com/zhmushan/gemini/wiki/video-createOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/video-fetchAll)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/video-fetchOne)
+-->
 
 ## courses
 * [create](https://github.com/zhmushan/gemini/wiki/courses-create)
