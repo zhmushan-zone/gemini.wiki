@@ -25,3 +25,6 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/courses-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/courses-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/courses-delete)
+
+## files
+* [coverImg](https://github.com/zhmushan/gemini/wiki/cover-img)
