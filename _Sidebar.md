@@ -27,4 +27,4 @@
 * [delete](https://github.com/zhmushan/gemini/wiki/courses-delete)
 
 ## files
-* [coverImg](https://github.com/zhmushan/gemini/wiki/cover-img)
+* [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
