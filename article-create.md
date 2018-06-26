@@ -15,7 +15,7 @@ header
   "title": "title",
   "coverImg": "coverImg",
   "type": [0, 1, 2],
-  "difficulty": 0
+  "content": "content"
 }
 ```
 
@@ -28,7 +28,7 @@ header
     "id": "id",
     "title": "title",
     "coverImg": "coverImg",
-    "direction": 1,
+    "content": "content",
     "type": [0, 1, 2],
     "authorId": "authorId"
   }
