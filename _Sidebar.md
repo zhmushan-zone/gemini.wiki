@@ -26,5 +26,8 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/courses-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/courses-delete)
 
+## articles
+* [create](https://github.com/zhmushan/gemini/wiki/article-create)
+
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
