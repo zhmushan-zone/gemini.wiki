@@ -28,9 +28,9 @@ header
   "code": 1,
   "msg": "SUCCESS",
   "data": {
-    "id": "5b29e61cca51891746b20206",
+    "id": "id",
     "title": "title",
-    "coverImg": "asdasdsad",
+    "coverImg": "coverImg",
     "direction": 1,
     "type": [0, 1, 2],
     "difficulty": 0,
@@ -39,7 +39,8 @@ header
       {
         "title": "title"
       }
-    ]
+    ],
+    "authorId": "authorId"
   }
 }
 ```
