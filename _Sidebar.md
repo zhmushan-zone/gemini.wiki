@@ -11,6 +11,7 @@
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
 * [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
 * [validateEmail](https://github.com/zhmushan/gemini/wiki/user-validateEmail)
+* [watchTag](https://github.com/zhmushan/gemini/wiki/user-watchTag)
 
 <!--
 ## videos
