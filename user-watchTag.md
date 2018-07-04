@@ -1,5 +1,5 @@
 ```
-GET /api/users/watch/tag/:id
+PUT /api/users/watch/tag/:id
 ```
 
 返回
