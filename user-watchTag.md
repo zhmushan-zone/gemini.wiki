@@ -1,5 +1,19 @@
 ```
-PUT /api/users/watch/tag/:id
+PUT /api/users/tags
+```
+
+headers
+```
+{
+  "token": "token"
+}
+```
+
+参数
+```
+{
+  "tags": [0, 1]
+}
 ```
 
 返回
