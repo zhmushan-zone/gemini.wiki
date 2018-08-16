@@ -29,6 +29,17 @@
 
 ## articles
 * [create](https://github.com/zhmushan/gemini/wiki/article-create)
+* [update](https://github.com/zhmushan/gemini/wiki/article-update)
+* [fetchOne](https://github.com/zhmushan/gemini/wiki/article-fetchOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
+* [delete](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
+
+## issues
+* [create](https://github.com/zhmushan/gemini/wiki/issue-create)
+* [update](https://github.com/zhmushan/gemini/wiki/issue-update)
+* [fetchOne](https://github.com/zhmushan/gemini/wiki/issue-fetchOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
+* [delete](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
