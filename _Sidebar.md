@@ -32,7 +32,7 @@
 * [update](https://github.com/zhmushan/gemini/wiki/article-update)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/article-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
-* [delete](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
+* [delete](https://github.com/zhmushan/gemini/wiki/article-delete)
 
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
