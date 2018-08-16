@@ -21,11 +21,11 @@
 -->
 
 ## courses
-* [create](https://github.com/zhmushan/gemini/wiki/courses-create)
-* [update](https://github.com/zhmushan/gemini/wiki/courses-update)
-* [fetchOne](https://github.com/zhmushan/gemini/wiki/courses-fetchOne)
-* [fetchAll](https://github.com/zhmushan/gemini/wiki/courses-fetchAll)
-* [delete](https://github.com/zhmushan/gemini/wiki/courses-delete)
+* [create](https://github.com/zhmushan/gemini/wiki/course-create)
+* [update](https://github.com/zhmushan/gemini/wiki/course-update)
+* [fetchOne](https://github.com/zhmushan/gemini/wiki/course-fetchOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/course-fetchAll)
+* [delete](https://github.com/zhmushan/gemini/wiki/course-delete)
 
 ## articles
 * [create](https://github.com/zhmushan/gemini/wiki/article-create)
