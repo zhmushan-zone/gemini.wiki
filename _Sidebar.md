@@ -40,7 +40,7 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/issue-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
-* [comment](https://github.com/zhmushan/gemini/wiki/issue-comment)
+* [comment(未完成)](https://github.com/zhmushan/gemini/wiki/issue-comment(未完成))
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
