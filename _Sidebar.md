@@ -44,6 +44,7 @@
 * [reply(未完成)](https://github.com/zhmushan/gemini/wiki/issue-reply(未完成))
 * [agree(未完成)](https://github.com/zhmushan/gemini/wiki/issue-agree(未完成))
 * [against(未完成)](https://github.com/zhmushan/gemini/wiki/issue-against(未完成))
+* [follow(未完成)](https://github.com/zhmushan/gemini/wiki/issue-follow(未完成))
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
