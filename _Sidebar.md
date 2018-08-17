@@ -42,7 +42,7 @@
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [comment(未完成)](https://github.com/zhmushan/gemini/wiki/issue-comment(未完成))
 * [reply(未完成)](https://github.com/zhmushan/gemini/wiki/issue-reply(未完成))
-* [agree(未完成)](https://github.com/zhmushan/gemini/wiki/issue-against(未完成))
+* [agree(未完成)](https://github.com/zhmushan/gemini/wiki/issue-agree(未完成))
 * [against(未完成)](https://github.com/zhmushan/gemini/wiki/issue-against(未完成))
 
 ## files
