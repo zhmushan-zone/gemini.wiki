@@ -40,11 +40,11 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/issue-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
-* [comment(未完成)](https://github.com/zhmushan/gemini/wiki/issue-comment(未完成))
-* [reply(未完成)](https://github.com/zhmushan/gemini/wiki/issue-reply(未完成))
-* [agree(未完成)](https://github.com/zhmushan/gemini/wiki/issue-agree(未完成))
-* [against(未完成)](https://github.com/zhmushan/gemini/wiki/issue-against(未完成))
-* [follow(未完成)](https://github.com/zhmushan/gemini/wiki/issue-follow(未完成))
+* [reply](https://github.com/zhmushan/gemini/wiki/issue-reply)
+* [subReply](https://github.com/zhmushan/gemini/wiki/issue-subReply)
+* [replyUp](https://github.com/zhmushan/gemini/wiki/issue-replyUp)
+* [replyDown](https://github.com/zhmushan/gemini/wiki/issue-replyDown)
+* [watch](https://github.com/zhmushan/gemini/wiki/issue-watch)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
