@@ -1,5 +1,5 @@
 ```
-POST /api/issues/reply
+POST /api/issues/reply/:id/subreply
 ```
 
 header
@@ -12,7 +12,6 @@ header
 参数
 ```
 {
-  "commentid": "commentid",
   "content": "content"
 }
 ```
@@ -24,11 +23,12 @@ header
   "msg": "SUCCESS",
   "data":{
     {
-      "id": "asdasd",
-      "from": "asdasd",
-      "to": "asdasd",
+      "id": "id",
+      "from": "userId",
+      "to": "userId",
       "content": "content",
-      "time": "2018-08-17"
+      "updateAt": "2018-08-17",
+      "createAt": "2018-08-17"
     }
   }
 }
