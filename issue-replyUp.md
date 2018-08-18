@@ -1,18 +1,11 @@
 ```
-PUT /api/issues/agree
+PUT /api/issues/reply/:id/up
 ```
 
 header
 ```
 {
   "token": "token"
-}
-```
-
-参数
-```
-{
-  "problemid": "problemid"
 }
 ```
 
