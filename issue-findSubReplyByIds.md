@@ -1,5 +1,5 @@
 ```
-POST /api/issues/reply/ids
+POST /api/issues/reply/subreply/ids
 ```
 
 参数
