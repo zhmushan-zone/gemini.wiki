@@ -12,7 +12,8 @@ header
 参数
 ```
 {
-  "content": "content"
+  "content": "content",
+  "to": "userId"
 }
 ```
 
