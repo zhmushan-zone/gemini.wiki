@@ -5,7 +5,6 @@ PUT /api/users/avatar
 header
 ```
 {
-  "id": "id",
   "token": "token"
 }
 ```
