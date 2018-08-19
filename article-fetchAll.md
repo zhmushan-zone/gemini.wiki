@@ -8,9 +8,6 @@ GET /api/articles
   "code": 1,
   "msg": "SUCCESS",
   "data": [{
-  "code": 1,
-  "msg": "SUCCESS",
-  "data": {
     "id": "id",
     "title": "title",
     "coverImg": "coverImg",
@@ -20,7 +17,6 @@ GET /api/articles
     "commentsId": [],
     "createAt": "2018-8-19 16:34:28",
     "updateAt": "2018-8-19 16:34:28"
-  }
-}]
+  }]
 }
 ```
