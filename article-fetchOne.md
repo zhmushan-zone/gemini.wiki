@@ -13,7 +13,9 @@ GET /api/articles/:id
     "coverImg": "coverImg",
     "content": "content",
     "type": [0, 1, 2],
-    "authorId": "authorId"
+    "authorId": "authorId",
+    "createAt": "2018-8-19 16:34:28",
+    "updateAt": "2018-8-19 16:34:28"
   }
 }
 ```
