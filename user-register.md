@@ -23,10 +23,16 @@ headers
 {
   "code": "1",
   "msg": "SUCCESS",
-  "data": {
+  "data":{
     "id": "id",
     "username": "username",
     "email": "email",
+    "avatar": "",
+    "city": "",
+    "sex": 2,
+    "signature": "",
+    "role": 0,
+    "watchTags":[],
     "token": "token"
   }
 }
