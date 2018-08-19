@@ -15,7 +15,7 @@ header
   "nickname": "nickname",
   "job": "job",
   "city": "city",
-  "sex": "sex",
+  "sex": 1,
   "signature": "signature"
 }
 ```
