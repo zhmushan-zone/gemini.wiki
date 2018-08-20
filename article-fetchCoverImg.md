@@ -1,0 +1,1 @@
+GET /cover-img/:name
