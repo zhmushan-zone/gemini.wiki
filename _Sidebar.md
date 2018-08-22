@@ -35,6 +35,7 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/article-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/article-delete)
+* [up](https://github.com/zhmushan/gemini/wiki/article-up)
 * [createComment](https://github.com/zhmushan/gemini/wiki/article-createComment)
 * [fetchCoverImg](https://github.com/zhmushan/gemini/wiki/article-fetchCoverImg)
 
