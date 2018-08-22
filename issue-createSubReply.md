@@ -23,12 +23,11 @@ header
   "code": 1,
   "msg": "SUCCESS",
   "data":{
-    "id": "id",
-    "from": "userId",
-    "to": "userId",
-    "content": "content",
-    "updateAt": "2018-08-17",
-    "createAt": "2018-08-17"
+    ...subReply,
+    "fromUsername": "fromUsername",
+    "fromAvatar": "fromAvatar",
+    "toUsername": "toUsername",
+    "toAvatar": "toAvatar"
   }
 }
 ```
