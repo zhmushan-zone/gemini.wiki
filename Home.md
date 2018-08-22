@@ -44,6 +44,7 @@
   "content": "content",
   "type": [0, 1, 2],
   "authorId": "authorId",
+  "upersId": [],
   "commentsId": [],
   "createAt": "2018-8-19 16:34:28",
   "updateAt": "2018-8-19 16:34:28"
