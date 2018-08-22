@@ -52,8 +52,8 @@
 * [replyUp](https://github.com/zhmushan/gemini/wiki/issue-replyUp)
 * [replyDown](https://github.com/zhmushan/gemini/wiki/issue-replyDown)
 * [watch](https://github.com/zhmushan/gemini/wiki/issue-watch)
-* [fetchReplyNumWeekly](https://github.com/zhmushan/gemini/wiki/issue-reply-num-weekly)
-* [fetchReplyNumTotally](https://github.com/zhmushan/gemini/wiki/issue-reply-num-totally)
+* [fetchReplyNumWeekly](https://github.com/zhmushan/gemini/wiki/issue-fetchReplyNumWeekly)
+* [fetchReplyNumTotally](https://github.com/zhmushan/gemini/wiki/issue-reply-fetchReplyNumTotally)
 * [fetchUserApprovedNumByTag](https://github.com/zhmushan/gemini/wiki/issue-fetchUserApprovedNumByTag)
 
 ## files
