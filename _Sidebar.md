@@ -7,6 +7,7 @@
 * [auth](https://github.com/zhmushan/gemini/wiki/user-auth)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/user-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
+* [fetchByIds](https://github.com/zhmushan/gemini/wiki/user-fetchByIds)
 * [update](https://github.com/zhmushan/gemini/wiki/user-update)
 * [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
@@ -36,11 +37,13 @@
 * [delete](https://github.com/zhmushan/gemini/wiki/article-delete)
 * [createComment](https://github.com/zhmushan/gemini/wiki/article-createComment)
 * [fetchCoverImg](https://github.com/zhmushan/gemini/wiki/article-fetchCoverImg)
+
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
 * [update](https://github.com/zhmushan/gemini/wiki/issue-update)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/issue-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
+* [fetchByTag(intersect)](https://github.com/zhmushan/gemini/wiki/issue-fetchByTag(intersect))
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [findReplyByIds](https://github.com/zhmushan/gemini/wiki/issue-findReplyByIds)
 * [createReply](https://github.com/zhmushan/gemini/wiki/issue-createReply)
