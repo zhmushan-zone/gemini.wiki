@@ -108,3 +108,15 @@
   "createAt": "2018-08-17"
 }
 ```
+
+### <a name="report"></a> Report
+```
+{
+  "id": "id",
+  "srcId": "srcId",
+  "type": 0,
+  "reason": 0,
+  "updateAt": "2018-08-17",
+  "createAt": "2018-08-17"
+}
+```
