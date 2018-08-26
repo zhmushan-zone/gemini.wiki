@@ -114,8 +114,10 @@
 {
   "id": "id",
   "srcId": "srcId",
+  "msg": "msg",
   "type": 0,
   "reason": 0,
+  "reporterId": "reporterId",
   "updateAt": "2018-08-17",
   "createAt": "2018-08-17"
 }
