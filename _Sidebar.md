@@ -61,5 +61,8 @@
 * [fetchUserApprovedNumByTag](https://github.com/zhmushan/gemini/wiki/issue-fetchUserApprovedNumByTag)
 * [changeStatus](https://github.com/zhmushan/gemini/wiki/issue-changeStatus)
 
+## reports
+* [create](https://github.com/zhmushan/gemini/wiki/report-create)
+
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
