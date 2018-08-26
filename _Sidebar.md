@@ -59,6 +59,7 @@
 * [fetchReplyNumWeekly](https://github.com/zhmushan/gemini/wiki/issue-fetchReplyNumWeekly)
 * [fetchReplyNumTotally](https://github.com/zhmushan/gemini/wiki/issue-fetchReplyNumTotally)
 * [fetchUserApprovedNumByTag](https://github.com/zhmushan/gemini/wiki/issue-fetchUserApprovedNumByTag)
+* [changeStatus](https://github.com/zhmushan/gemini/wiki/issue-changeStatus)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
