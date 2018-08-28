@@ -14,6 +14,8 @@
 * [sendEmail](https://github.com/zhmushan/gemini/wiki/user-sendEmail)
 * [validateEmail](https://github.com/zhmushan/gemini/wiki/user-validateEmail)
 * [watchTag](https://github.com/zhmushan/gemini/wiki/user-watchTag)
+* [watchArticleType](https://github.com/zhmushan/gemini/wiki/user-watchArticleType)
+* [watchUser](https://github.com/zhmushan/gemini/wiki/user-watchUser)
 
 <!--
 ## videos
