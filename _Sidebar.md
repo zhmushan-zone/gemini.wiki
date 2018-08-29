@@ -65,6 +65,7 @@
 
 ## reports
 * [create](https://github.com/zhmushan/gemini/wiki/report-create)
+* [fetchByType](https://github.com/zhmushan/gemini/wiki/report-fetchByType)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
