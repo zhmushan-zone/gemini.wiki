@@ -40,13 +40,13 @@
 * [fetchByCategory](https://github.com/zhmushan/gemini/wiki/article-fetchByCategory)
 * [fetchByUserWatchArticleType](https://github.com/zhmushan/gemini/wiki/article-fetchByUserWatchArticleType)
 * [fetchAuthorByCategory](https://github.com/zhmushan/gemini/wiki/article-fetchAuthorByCategory)
-* [fetchCommentByIds](https://github.com/zhmushan/gemini/wiki/issue-fetchCommentByIds)
+* [fetchCommentByIds](https://github.com/zhmushan/gemini/wiki/article-fetchCommentByIds)
 * [delete](https://github.com/zhmushan/gemini/wiki/article-delete)
 * [up](https://github.com/zhmushan/gemini/wiki/article-up)
 * [createComment](https://github.com/zhmushan/gemini/wiki/article-createComment)
 * [fetchCoverImg](https://github.com/zhmushan/gemini/wiki/article-fetchCoverImg)
-* [commentUp](https://github.com/zhmushan/gemini/wiki/issue-commentUp)
-* [commentDown](https://github.com/zhmushan/gemini/wiki/issue-commentDown)
+* [commentUp](https://github.com/zhmushan/gemini/wiki/article-commentUp)
+* [commentDown](https://github.com/zhmushan/gemini/wiki/article-commentDown)
 
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
