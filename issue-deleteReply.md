@@ -1,5 +1,5 @@
 ```
-DELETE /api/issues/:id
+DELETE /api/issues/reply/:id
 ```
 
 返回
