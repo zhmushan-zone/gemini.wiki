@@ -1,5 +1,5 @@
 ```
-GET /api/reports/:type
+GET /api/reports/type/:type
 ```
 
 header
