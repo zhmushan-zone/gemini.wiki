@@ -1,5 +1,5 @@
 ```
-POST /api/article/:id/comment
+POST /api/articles/:id/comment
 ```
 
 header
