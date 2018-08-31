@@ -73,6 +73,7 @@
 * [create](https://github.com/zhmushan/gemini/wiki/report-create)
 * [fetchByType](https://github.com/zhmushan/gemini/wiki/report-fetchByType)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/report-fetchOne)
+* [changeStatus](https://github.com/zhmushan/gemini/wiki/report-changeStatus)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
