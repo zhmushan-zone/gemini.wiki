@@ -55,6 +55,8 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [fetchByTag(intersect)](https://github.com/zhmushan/gemini/wiki/issue-fetchByTag(intersect))
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-delete)
+* [deleteReply](https://github.com/zhmushan/gemini/wiki/issue-deleteReply)
+* [deleteSubReply](https://github.com/zhmushan/gemini/wiki/issue-deleteSubReply)
 * [findReplyByIds](https://github.com/zhmushan/gemini/wiki/issue-findReplyByIds)
 * [createReply](https://github.com/zhmushan/gemini/wiki/issue-createReply)
 * [findSubReplyByIds](https://github.com/zhmushan/gemini/wiki/issue-findSubReplyByIds)
