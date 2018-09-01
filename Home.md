@@ -58,7 +58,7 @@
   "id": "id",
   "content": "content",
   "authorId": "authorId",
-  "commentsId": [],
+  "to": "commentId",
   "createAt": "2018-8-19 16:41:03",
   "updateAt": "2018-8-19 16:41:03"
 }
