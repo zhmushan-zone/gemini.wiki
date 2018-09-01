@@ -12,7 +12,8 @@ header
 参数
 ```
 {
-  "content": "content"
+  "content": "content",
+  "to": "commentId"
 }
 ```
 
@@ -22,12 +23,7 @@ header
   "code": 1,
   "msg": "SUCCESS",
   "data":{
-    "id": "id",
-    "content": "content",
-    "authorId": "authorId",
-    "commentsId":[],
-    "createAt": "2018-8-19 16:41:03",
-    "updateAt": "2018-8-19 16:41:03",
+    ...comment,
     "authorUsername": "zhang",
     "authorAvatar": "26da85aa613fb648521f0bf35ed31ca5"
   }
