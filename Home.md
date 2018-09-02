@@ -13,6 +13,8 @@
   "role": 0,
   "watchTags": [],
   "watchIssuesId": [],
+  "watchArticleTypes": [],
+  "watchUsersId": [],
   "createAt": "2018-8-19 15:35:16",
   "updateAt": "2018-8-19 15:35:16"
 }
