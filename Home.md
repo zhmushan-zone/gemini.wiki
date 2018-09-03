@@ -7,6 +7,7 @@
   "username": "username",
   "email": "email",
   "avatar": "",
+  "job": "",
   "city": "",
   "sex": 2,
   "signature": "",
