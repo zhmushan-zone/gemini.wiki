@@ -16,6 +16,7 @@
 * [watchTag](https://github.com/zhmushan/gemini/wiki/user-watchTag)
 * [watchArticleType](https://github.com/zhmushan/gemini/wiki/user-watchArticleType)
 * [watchUser](https://github.com/zhmushan/gemini/wiki/user-watchUser)
+* [delete](https://github.com/zhmushan/gemini/wiki/user-delete)
 
 <!--
 ## videos
