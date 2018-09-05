@@ -50,6 +50,7 @@
   "upersId": [],
   "commentsId": [],
   "category": 0,
+  "viewnum": 0,
   "createAt": "2018-8-19 16:34:28",
   "updateAt": "2018-8-19 16:34:28"
 }
