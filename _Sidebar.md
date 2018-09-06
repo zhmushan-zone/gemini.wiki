@@ -18,9 +18,9 @@
 * [watchUser](https://github.com/zhmushan/gemini/wiki/user-watchUser)
 * [delete](https://github.com/zhmushan/gemini/wiki/user-delete)
 
-<!--
 ## videos
-* [createOne](https://github.com/zhmushan/gemini/wiki/video-createOne)
+* [create](https://github.com/zhmushan/gemini/wiki/video-create)
+<!--
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/video-fetchAll)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/video-fetchOne)
 -->
