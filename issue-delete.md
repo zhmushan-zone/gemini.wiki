@@ -6,6 +6,7 @@ DELETE /api/issues/:id
 ```
 {
   "code": 1,
-  "msg": "SUCCESS"
+  "msg": "SUCCESS",
+  "data": [issue]
 }
 ```
