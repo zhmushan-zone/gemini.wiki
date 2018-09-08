@@ -2,6 +2,13 @@
 PUT /api/users/watch/user/:id
 ```
 
+header
+```
+{
+  "token": "token"
+}
+```
+
 返回
 ```
 {
