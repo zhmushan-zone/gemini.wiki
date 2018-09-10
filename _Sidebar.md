@@ -39,6 +39,7 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
 * [fetchByAuthorId](https://github.com/zhmushan/gemini/wiki/article-fetchByAuthorId)
 * [fetchByCategory](https://github.com/zhmushan/gemini/wiki/article-fetchByCategory)
+* [fetchByUpersId](https://github.com/zhmushan/gemini/wiki/article-fetchByUpersId)
 * [fetchByUserWatchArticleType](https://github.com/zhmushan/gemini/wiki/article-fetchByUserWatchArticleType)
 * [fetchAuthorByCategory](https://github.com/zhmushan/gemini/wiki/article-fetchAuthorByCategory)
 * [fetchCommentByIds](https://github.com/zhmushan/gemini/wiki/article-fetchCommentByIds)
