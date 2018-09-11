@@ -33,9 +33,15 @@
   "difficulty": 0,
   "price": 10,
   "sections": [{
-      "title": "title"
+    "title": "title",
+    "nodes": [{
+      "title": "title",
+      "video": "videoPath"
+    }]
   }],
-  "authorId": "authorId"
+  "authorId": "authorId",
+  "createAt": "2018-8-19 15:35:16",
+  "updateAt": "2018-8-19 15:35:16"
 }
 ```
 
