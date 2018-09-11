@@ -13,12 +13,19 @@ header
 ```
 {
   "title": "title",
+  "decs": "decs",
   "coverImg": "coverImg",
   "direction": 1,
   "type": [0, 1, 2],
   "difficulty": 0,
   "price": 10,
-  "sections": [{"title": "title"}]
+  "sections": [{
+    "title": "title",
+    "nodes": [{
+      "title": "title",
+      "video": "videoPath"
+    }]
+  }]
 }
 ```
 
@@ -27,20 +34,6 @@ header
 {
   "code": 1,
   "msg": "SUCCESS",
-  "data": {
-    "id": "id",
-    "title": "title",
-    "coverImg": "coverImg",
-    "direction": 1,
-    "type": [0, 1, 2],
-    "difficulty": 0,
-    "price": 10,
-    "sections": [
-      {
-        "title": "title"
-      }
-    ],
-    "authorId": "authorId"
-  }
+  "data": course
 }
 ```
