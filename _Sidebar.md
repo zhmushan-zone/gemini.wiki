@@ -49,6 +49,7 @@
 * [fetchCoverImg](https://github.com/zhmushan/gemini/wiki/article-fetchCoverImg)
 * [commentUp](https://github.com/zhmushan/gemini/wiki/article-commentUp)
 * [commentDown](https://github.com/zhmushan/gemini/wiki/article-commentDown)
+* [changeStatus](https://github.com/zhmushan/gemini/wiki/article-changeStatus)
 
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
