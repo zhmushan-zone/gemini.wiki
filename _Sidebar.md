@@ -17,6 +17,7 @@
 * [watchArticleType](https://github.com/zhmushan/gemini/wiki/user-watchArticleType)
 * [watchUser](https://github.com/zhmushan/gemini/wiki/user-watchUser)
 * [delete](https://github.com/zhmushan/gemini/wiki/user-delete)
+* [search](https://github.com/zhmushan/gemini/wiki/user-search)
 
 ## videos
 * [create](https://github.com/zhmushan/gemini/wiki/video-create)
@@ -33,6 +34,7 @@
 * [delete](https://github.com/zhmushan/gemini/wiki/course-delete)
 * [rate](https://github.com/zhmushan/gemini/wiki/course-rate)
 * [createComment](https://github.com/zhmushan/gemini/wiki/course-createComment)
+* [search](https://github.com/zhmushan/gemini/wiki/course-search)
 
 ## articles
 * [create](https://github.com/zhmushan/gemini/wiki/article-create)
@@ -55,6 +57,7 @@
 * [changeStatus](https://github.com/zhmushan/gemini/wiki/article-changeStatus)
 * [fetchUpNumWeekly](https://github.com/zhmushan/gemini/wiki/article-fetchUpNumWeekly)
 * [fetchUpNumMonthly](https://github.com/zhmushan/gemini/wiki/article-fetchUpNumMonthly)
+* [search](https://github.com/zhmushan/gemini/wiki/article-search)
 
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
@@ -76,6 +79,7 @@
 * [fetchReplyNumTotally](https://github.com/zhmushan/gemini/wiki/issue-fetchReplyNumTotally)
 * [fetchUserApprovedNumByTag](https://github.com/zhmushan/gemini/wiki/issue-fetchUserApprovedNumByTag)
 * [changeStatus](https://github.com/zhmushan/gemini/wiki/issue-changeStatus)
+* [search](https://github.com/zhmushan/gemini/wiki/issue-search)
 
 ## reports
 * [create](https://github.com/zhmushan/gemini/wiki/report-create)
