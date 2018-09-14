@@ -31,6 +31,7 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/course-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/course-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/course-delete)
+* [rate](https://github.com/zhmushan/gemini/wiki/course-rate)
 * [createComment](https://github.com/zhmushan/gemini/wiki/course-createComment)
 
 ## articles
