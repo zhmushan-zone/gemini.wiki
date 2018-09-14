@@ -31,6 +31,7 @@
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/course-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/course-fetchAll)
 * [delete](https://github.com/zhmushan/gemini/wiki/course-delete)
+* [createComment](https://github.com/zhmushan/gemini/wiki/course-createComment)
 
 ## articles
 * [create](https://github.com/zhmushan/gemini/wiki/article-create)
@@ -50,6 +51,8 @@
 * [commentUp](https://github.com/zhmushan/gemini/wiki/article-commentUp)
 * [commentDown](https://github.com/zhmushan/gemini/wiki/article-commentDown)
 * [changeStatus](https://github.com/zhmushan/gemini/wiki/article-changeStatus)
+* [fetchUpNumWeekly](https://github.com/zhmushan/gemini/wiki/article-fetchUpNumWeekly)
+* [fetchUpNumMonthly](https://github.com/zhmushan/gemini/wiki/article-fetchUpNumMonthly)
 
 ## issues
 * [create](https://github.com/zhmushan/gemini/wiki/issue-create)
