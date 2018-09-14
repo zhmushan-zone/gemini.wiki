@@ -39,6 +39,7 @@
 * [update](https://github.com/zhmushan/gemini/wiki/article-update)
 * [fetchOne](https://github.com/zhmushan/gemini/wiki/article-fetchOne)
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/article-fetchAll)
+* [fetchByIds](https://github.com/zhmushan/gemini/wiki/article-fetchByIds)
 * [fetchByAuthorId](https://github.com/zhmushan/gemini/wiki/article-fetchByAuthorId)
 * [fetchByCategory](https://github.com/zhmushan/gemini/wiki/article-fetchByCategory)
 * [fetchByUpersId](https://github.com/zhmushan/gemini/wiki/article-fetchByUpersId)
