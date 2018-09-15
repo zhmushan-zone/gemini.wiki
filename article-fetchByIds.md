@@ -1,5 +1,10 @@
 ```
-GET /api/articles/ids
+POST /api/articles/ids
+```
+
+参数
+```
+["id"]
 ```
 
 返回
