@@ -35,7 +35,6 @@
 * [rate](https://github.com/zhmushan/gemini/wiki/course-rate)
 * [createComment](https://github.com/zhmushan/gemini/wiki/course-createComment)
 * [search](https://github.com/zhmushan/gemini/wiki/course-search)
-* [join](https://github.com/zhmushan/gemini/wiki/course-join)
 
 ## articles
 * [create](https://github.com/zhmushan/gemini/wiki/article-create)
