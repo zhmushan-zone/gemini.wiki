@@ -12,8 +12,8 @@ header
 参数
 ```
 {
-  "num": 1,
-  "content": "content"
+  "rate": 1,
+  "rateComment": "content"
 }
 ```
 
