@@ -18,6 +18,7 @@
 * [watchUser](https://github.com/zhmushan/gemini/wiki/user-watchUser)
 * [delete](https://github.com/zhmushan/gemini/wiki/user-delete)
 * [search](https://github.com/zhmushan/gemini/wiki/user-search)
+* [shoppingcart](https://github.com/zhmushan/gemini/wiki/user-shoppingcart)
 
 ## videos
 * [create](https://github.com/zhmushan/gemini/wiki/video-create)
