@@ -1,11 +1,19 @@
 ```
-PUT /api/courses/:id/:rate
+PUT /api/courses/:id
 ```
 
 header
 ```
 {
   "token": "token"
+}
+```
+
+参数
+```
+{
+  "num": 1,
+  "content": "content"
 }
 ```
 
