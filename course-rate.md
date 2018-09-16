@@ -1,5 +1,5 @@
 ```
-PUT /api/courses/:id
+PUT /api/courses/rate/:id
 ```
 
 header
