@@ -40,6 +40,10 @@
     }]
   }],
   "authorId": "authorId",
+  "commentsId": ["commentsId"],
+  "joinersId": ["joinersId"],
+  "rate": {"id_1": 2, "id_2": 3},
+  "rateComment": {"id_1": "comment", "id_2": "comment"},
   "createAt": "2018-8-19 15:35:16",
   "updateAt": "2018-8-19 15:35:16"
 }
@@ -58,6 +62,7 @@
   "commentsId": [],
   "category": 0,
   "viewnum": 0,
+  "status": 0,
   "createAt": "2018-8-19 16:34:28",
   "updateAt": "2018-8-19 16:34:28"
 }
@@ -89,6 +94,7 @@
   "viewnum": 0,
   "watchersId":[],
   "status": 0,
+  "bindCourseId": "bindCourseId",
   "updateAt": "2018-8-18 17:46:42",
   "createAt": "2018-8-18 17:46:42"
 }
@@ -129,6 +135,7 @@
   "type": 0,
   "reason": 0,
   "reporterId": "reporterId",
+  "status": 0,
   "updateAt": "2018-08-17",
   "createAt": "2018-08-17"
 }
