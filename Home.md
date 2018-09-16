@@ -17,6 +17,9 @@
   "watchArticleTypes": [],
   "watchUsersId": [],
   "watchedUsersId": [],
+  "joinCourse": [],
+  "integral": 0,
+  "shoppingcart": [],
   "createAt": "2018-8-19 15:35:16",
   "updateAt": "2018-8-19 15:35:16"
 }
