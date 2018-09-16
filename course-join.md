@@ -1,5 +1,5 @@
 ```
-PUT /api/courses//join:id
+PUT /api/courses/join/:id
 ```
 
 header
