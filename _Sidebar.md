@@ -70,6 +70,7 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/issue-fetchAll)
 * [fetchByTag(intersect)](https://github.com/zhmushan/gemini/wiki/issue-fetchByTag(intersect))
 * [fetchByAuthorId](https://github.com/zhmushan/gemini/wiki/issue-fetchByAuthorId)
+* [fetchByCourseId](https://github.com/zhmushan/gemini/wiki/issue-fetchByCourseId)
 * [fetchByReplyAuthorId](https://github.com/zhmushan/gemini/wiki/issue-fetchByReplyAuthorId)
 * [delete](https://github.com/zhmushan/gemini/wiki/issue-delete)
 * [deleteReply](https://github.com/zhmushan/gemini/wiki/issue-deleteReply)
