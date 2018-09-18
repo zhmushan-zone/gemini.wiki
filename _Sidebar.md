@@ -95,5 +95,9 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/report-fetchAll)
 * [changeStatus](https://github.com/zhmushan/gemini/wiki/report-changeStatus)
 
+## notices
+* [create](https://github.com/zhmushan/gemini/wiki/notice-create)
+* [read](https://github.com/zhmushan/gemini/wiki/notice-create)
+
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
