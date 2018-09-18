@@ -9,6 +9,7 @@
 * [fetchAll](https://github.com/zhmushan/gemini/wiki/user-fetchAll)
 * [fetchByIds](https://github.com/zhmushan/gemini/wiki/user-fetchByIds)
 * [fetchShoppingcart](https://github.com/zhmushan/gemini/wiki/user-fetchShoppingcart)
+* [fetchActivities](https://github.com/zhmushan/gemini/wiki/user-fetchActivities)
 * [update](https://github.com/zhmushan/gemini/wiki/user-update)
 * [updateAvatar](https://github.com/zhmushan/gemini/wiki/user-updateAvatar)
 * [fetchAvatar](https://github.com/zhmushan/gemini/wiki/user-fetchAvatar)
