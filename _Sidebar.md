@@ -55,6 +55,7 @@
 * [delete](https://github.com/zhmushan/gemini/wiki/article-delete)
 * [up](https://github.com/zhmushan/gemini/wiki/article-up)
 * [createComment](https://github.com/zhmushan/gemini/wiki/article-createComment)
+* [deleteComment](https://github.com/zhmushan/gemini/wiki/article-deleteComment)
 * [fetchCoverImg](https://github.com/zhmushan/gemini/wiki/article-fetchCoverImg)
 * [commentUp](https://github.com/zhmushan/gemini/wiki/article-commentUp)
 * [commentDown](https://github.com/zhmushan/gemini/wiki/article-commentDown)
