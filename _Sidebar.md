@@ -98,7 +98,7 @@
 ## notices
 * [create](https://github.com/zhmushan/gemini/wiki/notice-create)
 * [read](https://github.com/zhmushan/gemini/wiki/notice-read)
-* [fetchAll](https://github.com/zhmushan/gemini/wiki/notice-fetchAll)
+* [fetchOwn](https://github.com/zhmushan/gemini/wiki/notice-fetchOwn)
 
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
