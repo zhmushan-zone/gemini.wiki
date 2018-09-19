@@ -1,12 +1,5 @@
 ```
-GET /api/users/activities
-```
-
-header
-```
-{
-  "token": "token"
-}
+GET /api/users/:id/activities
 ```
 
 返回
