@@ -1,5 +1,5 @@
 ```
-PUT /api/notices/read/:id
+PUT /api/notices/read
 ```
 
 header
@@ -7,6 +7,11 @@ header
 {
   "token": "token"
 }
+```
+
+参数
+```
+["id"]
 ```
 
 返回
