@@ -102,5 +102,10 @@
 * [read](https://github.com/zhmushan/gemini/wiki/notice-read)
 * [fetchOwn](https://github.com/zhmushan/gemini/wiki/notice-fetchOwn)
 
+## suggestions
+* [create](https://github.com/zhmushan/gemini/wiki/suggestion-create)
+* [fetchOne](https://github.com/zhmushan/gemini/wiki/suggestion-fetchOne)
+* [fetchAll](https://github.com/zhmushan/gemini/wiki/suggestion-fetchAll)
+
 ## files
 * [coverImg](https://github.com/zhmushan/gemini/wiki/file-cover-img)
